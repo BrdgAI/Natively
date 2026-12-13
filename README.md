@@ -1,3 +1,5 @@
+> Fork of [Natively](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) ([heynatively.com](https://heynatively.com)), source-available under the Natively Personal Use Source License v1.0.
+
 <div align="center">
   <img src="assets/icon.png" width="150" alt="Natively AI Assistant Logo">
 
